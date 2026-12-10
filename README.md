@@ -24,7 +24,6 @@
 | **5+ Years** Linux & Security | Cisco · NASSCOM · Skill India | **4 flagship tools** | *The Unseen Human Firewall* |
 ## 🏆 CVEs Discovered
 
-> **Credited as `mrcyberharsh` on CVE.org**
 
 | CVE | Product | Vulnerability |
 | :--- | :--- | :--- |
