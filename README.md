@@ -9,6 +9,9 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harsh-saini-a7866641b)
 [![Website](https://img.shields.io/badge/Website-MR%20CYBER-1E293B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mrcyberharsh.github.io/mrcyber/)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manager.prachi@zohomail.in)
+![CVE Finder](https://img.shields.io/badge/CVE_Finder-2x-red)
+![Security Researcher](https://img.shields.io/badge/OpenEMR-Researcher-blue)
+![MR CYBER PULSE](https://img.shields.io/badge/MR_CYBER_PULSE-Active-green)
 
 </div>
 
