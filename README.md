@@ -30,8 +30,6 @@
 | **CVE-2026-148869** | OpenEMR | Missing Authorization - IDOR in Patient API |
 | **CVE-2026-148898** | OpenEMR | Missing Authorization - IDOR in User Update |
 
-**CNA:** VulnCheck
-**Published:** 09 Dec 2026
 ---
 
 ## 👤 About
