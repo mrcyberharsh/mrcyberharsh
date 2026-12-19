@@ -44,25 +44,18 @@ I design and build **affordable, jargon-free cybersecurity tools** for freelance
 
 ---
 
-## 🔓 Open Source
 
-| Project | What It Does |
-|---|---|
-| **[IoT Hunter](https://github.com/mrcyberharsh/iot-hunter)** | Discover and review IoT assets on networks you own or are authorized to assess. Asset discovery, device fingerprinting, CVE context, firmware review, PDF/JSON reports. |
-
----
-
-## 🚀 Flagship Products — MR CYBER PULSE
+## 🚀 Flagship Products — MR. CYBER PULSE
 
 | Product | What It Does | Access |
 |---|---|---|
-| **MR QR Scanner** | QR decoding with **UPI scam detection** and URL safety checks. Web · Windows · Linux · Android. | 🔒 Private / Paid |
-| **Dark Web Breach Monitor** | Client-side email & password breach checker — **no data leaves the browser**. | 🔒 Private / Paid |
-| **SMB Vulnerability Scanner** | Detects open port 445, SMBv1, disabled signing, null sessions. | 🔒 Private / Paid |
-| **Pentest Finding & Report Builder** | Raw scan output → **CVSS-scored, client-ready reports** with CERT-In + DPDP mapping. | 🔒 Private / Paid |
-| **MR CYBER Compliance Tracker** | Windows desktop GRC tool for CERT-In and DPDP Act controls with dashboards + audit-ready exports. | 🛠 In Development |
+| **MR QR Scanner** | QR decoding with **UPI scam detection** and URL safety checks. Web · Windows · Linux · Android. |  Private / Paid |
+| **Dark Web Breach Monitor** | Client-side email & password breach checker — **no data leaves the browser**. |  Private / Paid |
+| **SMB Vulnerability Scanner** | Detects open port 445, SMBv1, disabled signing, null sessions. |  Private / Paid |
+| **Pentest Finding & Report Builder** | Raw scan output → **CVSS-scored, client-ready reports** with CERT-In + DPDP mapping. |  Private / Paid |
+| **MR CYBER Compliance Tracker** | Windows desktop GRC tool for CERT-In and DPDP Act controls with dashboards + audit-ready exports. |  In Development |
 
-> All public/free tiers have moved to a **private, paid model**. Five-plus years of R&D sit behind these tools — access is **licensed, not given away**. Serious inquiries and enterprise access are welcome.
+> All public/free tiers have moved to a **private, paid model**.  Years of R&D sit behind these tools — access is **licensed, not given away**. Serious inquiries and enterprise access are welcome.
 
 ---
 
