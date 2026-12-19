@@ -22,7 +22,7 @@
 
 | 🛡 Experience | 🎓 Certified By | 📦 Products Live | 📖 Author Of |
 |:---:|:---:|:---:|:---:|
-| **5+ Years** Linux & Security | 【entity-Cisco¦canonical_name=Cisco】 · NASSCOM · 【entity-Skill India¦canonical_name=Skill India】 | **4 flagship tools** | *The Unseen Human Firewall* |
+| **5+ Years** Linux & Security | Cisco · NASSCOM · Skill India | **4 flagship tools** | *The Unseen Human Firewall* |
 
 ## 🏆 CVEs Discovered
 
