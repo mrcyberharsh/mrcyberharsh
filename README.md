@@ -169,7 +169,7 @@ The technologies I work with and use in my development projects.
 ![Linux](https://img.shields.io/badge/Linux-181A18?style=for-the-badge&logo=linux&logoColor=FCC624)
 ![Git](https://img.shields.io/badge/Git-181A18?style=for-the-badge&logo=git&logoColor=F05032)
 ![GitHub](https://img.shields.io/badge/GitHub-181A18?style=for-the-badge&logo=github&logoColor=white)
-![Networking](https://img.shields.io/badge/Networking-181A18?style=for-the-badge&logo=cisco&logoColor=white)
+![Gitlab](https://img.shields.io/badge/Gitlab-181A18?style=for-the-badge&logo=gitlab&logoColor=white)
 
 ---
 
