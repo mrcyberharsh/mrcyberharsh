@@ -46,7 +46,7 @@ My work sits at the intersection of:
 - 🐧 Linux and networking fundamentals
 - 🧪 Hands-on testing in my personal lab using real machines
 
-I bring around **5 years of hands-on Linux experience**, practical networking knowledge, and a curiosity that keeps pushing me to learn more.
+I bring around **4 years of hands-on Linux experience**, practical networking knowledge, and a curiosity that keeps pushing me to learn more.
 
 I believe security should be practical, understandable, and accessible — not buried under complicated jargon or enterprise-level pricing.
 
