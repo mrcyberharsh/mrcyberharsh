@@ -201,9 +201,6 @@ I'm interested in connecting with:
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=mrcyberharsh&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrcyberharsh&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-
-<img width="75%" src="https://streak-stats.demolab.com/?user=mrcyberharsh&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
 
 </div>
 
