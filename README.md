@@ -81,7 +81,7 @@ I enjoy investigating how applications work, understanding their security bounda
 
 A growing collection of practical security products under MR.CYBER PULSE.
 
-### 🛡️ Security & GRC Products
+###  Security & GRC Products
 
 **01. MR CYBER Compliance Tracker**
 
@@ -105,7 +105,7 @@ QR decoding with UPI scam detection and URL safety checks.
 
 ---
 
-## 🧰 Open-Source & Development Projects
+##  Open-Source & Development Projects
 
 Things I'm building, improving, and experimenting with:
 
