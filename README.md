@@ -60,8 +60,8 @@ I enjoy investigating how applications work, understanding their security bounda
 
 | CVE | Product | Vulnerability |
 | :--- | :--- | :--- |
-| **CVE-2026-148869** | OpenEMR | Missing Authorization — IDOR in Patient API |
-| **CVE-2026-148898** | OpenEMR | Missing Authorization — IDOR in User Update |
+| **CVE-2026-148869** | OpenEMR | Missing Authorization — IDOR in  User Update|
+| **CVE-2026-148898** | OpenEMR | Missing Authorization — IDOR in  Patient API|
 
 ### Areas I'm Interested In
 
