@@ -43,7 +43,7 @@ My work sits at the intersection of:
 -  Governance, Risk & Compliance (GRC)
 - 🇮🇳 CERT-In guidelines and the DPDP Act 2023
 -  Defensive security and vulnerability research
-- 🐧 Linux and networking fundamentals
+-  Linux and networking fundamentals
 - 🧪 Hands-on testing in my personal lab using real machines
 
 I bring around **4 years of hands-on Linux experience**, practical networking knowledge, and a curiosity that keeps pushing me to learn more.
