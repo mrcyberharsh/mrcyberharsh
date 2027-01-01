@@ -42,7 +42,7 @@ My work sits at the intersection of:
 
 -  Governance, Risk & Compliance (GRC)
 - 🇮🇳 CERT-In guidelines and the DPDP Act 2023
-- 🔐 Defensive security and vulnerability research
+-  Defensive security and vulnerability research
 - 🐧 Linux and networking fundamentals
 - 🧪 Hands-on testing in my personal lab using real machines
 
