@@ -40,7 +40,7 @@ I build affordable GRC and defensive security tools for Indian SMBs, startups, f
 
 My work sits at the intersection of:
 
-- 🛡️ Governance, Risk & Compliance (GRC)
+-  Governance, Risk & Compliance (GRC)
 - 🇮🇳 CERT-In guidelines and the DPDP Act 2023
 - 🔐 Defensive security and vulnerability research
 - 🐧 Linux and networking fundamentals
