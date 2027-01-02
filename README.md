@@ -151,7 +151,7 @@ I don't believe learning ever really finishes. That's the fun part.
 
 ---
 
-## 🎉 Tech Stack
+##  Tech Stack
 
 The technologies I work with and use in my development projects.
 
